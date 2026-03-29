@@ -1,2 +1,14 @@
-# Data-Cleaning-Visualization-Project
-Work on a raw dataset to clean, process, and visualize insights.  Key Features: Handle missing values, outliers, and duplicates Use Python libraries like Pandas, Matplotlib, or Seaborn Create dashboards or visual reports of key findings
+# Auto MPG Data Analysis
+
+## Description
+This project analyzes the Auto MPG dataset using Python.
+
+## Features
+- Data cleaning
+- Outlier handling
+- Data visualization
+
+## Tools
+- Pandas
+- Matplotlib
+- Seaborn
